@@ -1,6 +1,6 @@
 # 🏦 Loan Management System & Application Chatbot
 
-A console-based C++ application containing a user-facing **Loan Application Chatbot** and a back-office **Lender Admin Portal** to streamline loan queries, applications, and approvals.
+A console-based C++ application containing a user-facing **Loan Application Chatbot** and a back-office **Lender Admin Portal** to streamline loan queries, applications, and approvals (screenshots attached at end) .
 
 ---
 
@@ -69,3 +69,31 @@ g++ -std=c++17 lender_main.cpp applicationsstatus.cpp application_input.cpp Appl
 - `loanhandler.cpp` — Manages reading/rendering loan options and installment calculations.
 - `applications.txt` — Central flat-file database storing all application records.
 - `*.txt` (e.g., `Home.txt`, `CarLoan.txt`, `BikeLoan.txt`) — Configured loan products and terms.
+
+<img width="997" height="533" alt="lender1" src="https://github.com/user-attachments/assets/349a6f63-754e-4a75-9c33-65b5bcde121f" />
+
+
+<img width="853" height="712" alt="lender2" src="https://github.com/user-attachments/assets/ef72e8d3-b291-40ff-8106-e1fd26c8c1d9" />
+
+<img width="707" height="832" alt="lender3" src="https://github.com/user-attachments/assets/305e2caa-c395-45d4-8b47-4c551e252e43" />
+
+<img width="582" height="250" alt="LENDER4" src="https://github.com/user-attachments/assets/697dd3a6-f567-4ca8-89e0-6d5f02fb8925" />
+
+
+
+
+<img width="432" height="287" alt="c1" src="https://github.com/user-attachments/assets/d945c76f-a7a0-48c0-b190-a3bfa44031e2" />
+
+
+<img width="721" height="485" alt="c2" src="https://github.com/user-attachments/assets/80e85337-e115-4501-9584-3e6155fb7b5d" />
+
+
+
+
+https://github.com/user-attachments/assets/d44764a8-736c-4d73-ad37-db71163fc10e
+
+
+
+
+
+
