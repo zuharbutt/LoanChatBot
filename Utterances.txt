@@ -1,0 +1,4 @@
+Hi#Hello! Please press A if you want to apply for a loan. Press X to exit
+Hello#Hi! Please press A if you want to apply for a loan. Press X to exit
+AoA#WaS! Please press A if you want to apply for a loan. Press X to exit
+Salam#Wa alaikum salam! Please press A if you want to apply for a loan. Press X to exit

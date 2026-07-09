@@ -1,0 +1,23 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# Build logs
+*.txt.log
+build.txt
+compile_out.txt
+err.txt
+errors.txt
+link_err.txt
+link2.txt
+test.txt
+
+# IDE / Editor
+.vscode/
+*.suo
+*.user
+
+# OS files
+Thumbs.db
+.DS_Store
